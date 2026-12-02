@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Расчёт футеровки</string>
+    <string name="title_activity_main">Расчёт футеровки</string>
+    <string name="package_name">app.termal.lining</string>
+    <string name="custom_url_scheme">app.termal.lining</string>
+</resources>

@@ -1,0 +1,649 @@
+{
+  "id": "dry-air-heos-7.2.0-101325Pa-r1",
+  "pressurePa": 101325,
+  "source": "CoolProp 7.2.0 HEOS::Air",
+  "rows": [
+    {
+      "temperatureC": -60,
+      "lambdaWmK": 0.0195969726531,
+      "nuM2s": 8.47835510403e-06,
+      "prandtl": 0.722296012475
+    },
+    {
+      "temperatureC": -50,
+      "lambdaWmK": 0.020416245463,
+      "nuM2s": 9.22403431463e-06,
+      "prandtl": 0.720041404348
+    },
+    {
+      "temperatureC": -40,
+      "lambdaWmK": 0.0212248743591,
+      "nuM2s": 9.99461190115e-06,
+      "prandtl": 0.717940842961
+    },
+    {
+      "temperatureC": -30,
+      "lambdaWmK": 0.0220232452891,
+      "nuM2s": 1.07895707561e-05,
+      "prandtl": 0.715979812263
+    },
+    {
+      "temperatureC": -20,
+      "lambdaWmK": 0.0228117314496,
+      "nuM2s": 1.16084206607e-05,
+      "prandtl": 0.714147231976
+    },
+    {
+      "temperatureC": -10,
+      "lambdaWmK": 0.023590691362,
+      "nuM2s": 1.24506965334e-05,
+      "prandtl": 0.712434601992
+    },
+    {
+      "temperatureC": 0,
+      "lambdaWmK": 0.0243604753679,
+      "nuM2s": 1.3315956785e-05,
+      "prandtl": 0.710835147298
+    },
+    {
+      "temperatureC": 10,
+      "lambdaWmK": 0.0251214164702,
+      "nuM2s": 1.42037817833e-05,
+      "prandtl": 0.709343620346
+    },
+    {
+      "temperatureC": 20,
+      "lambdaWmK": 0.0258738283029,
+      "nuM2s": 1.51137724263e-05,
+      "prandtl": 0.707955978393
+    },
+    {
+      "temperatureC": 30,
+      "lambdaWmK": 0.0266180150229,
+      "nuM2s": 1.60455488198e-05,
+      "prandtl": 0.706668826805
+    },
+    {
+      "temperatureC": 40,
+      "lambdaWmK": 0.0273542674377,
+      "nuM2s": 1.69987490538e-05,
+      "prandtl": 0.705479331332
+    },
+    {
+      "temperatureC": 50,
+      "lambdaWmK": 0.0280828634735,
+      "nuM2s": 1.79730280707e-05,
+      "prandtl": 0.704385049121
+    },
+    {
+      "temperatureC": 60,
+      "lambdaWmK": 0.0288040686837,
+      "nuM2s": 1.89680566187e-05,
+      "prandtl": 0.703383796582
+    },
+    {
+      "temperatureC": 70,
+      "lambdaWmK": 0.0295181367786,
+      "nuM2s": 1.99835202845e-05,
+      "prandtl": 0.702473546271
+    },
+    {
+      "temperatureC": 80,
+      "lambdaWmK": 0.0302253101618,
+      "nuM2s": 2.10191185984e-05,
+      "prandtl": 0.70165234701
+    },
+    {
+      "temperatureC": 90,
+      "lambdaWmK": 0.0309258204644,
+      "nuM2s": 2.2074564206e-05,
+      "prandtl": 0.700918262887
+    },
+    {
+      "temperatureC": 100,
+      "lambdaWmK": 0.0316198890678,
+      "nuM2s": 2.31495821006e-05,
+      "prandtl": 0.700269327758
+    },
+    {
+      "temperatureC": 110,
+      "lambdaWmK": 0.0323077276127,
+      "nuM2s": 2.42439089125e-05,
+      "prandtl": 0.699703512533
+    },
+    {
+      "temperatureC": 120,
+      "lambdaWmK": 0.0329895384897,
+      "nuM2s": 2.53572922487e-05,
+      "prandtl": 0.699218703042
+    },
+    {
+      "temperatureC": 130,
+      "lambdaWmK": 0.0336655153099,
+      "nuM2s": 2.64894900802e-05,
+      "prandtl": 0.698812686618
+    },
+    {
+      "temperatureC": 140,
+      "lambdaWmK": 0.0343358433546,
+      "nuM2s": 2.76402701721e-05,
+      "prandtl": 0.698483145811
+    },
+    {
+      "temperatureC": 150,
+      "lambdaWmK": 0.0350007000028,
+      "nuM2s": 2.88094095539e-05,
+      "prandtl": 0.698227657866
+    },
+    {
+      "temperatureC": 160,
+      "lambdaWmK": 0.035660255138,
+      "nuM2s": 2.99966940254e-05,
+      "prandtl": 0.698043698789
+    },
+    {
+      "temperatureC": 170,
+      "lambdaWmK": 0.0363146715335,
+      "nuM2s": 3.12019176962e-05,
+      "prandtl": 0.697928650959
+    },
+    {
+      "temperatureC": 180,
+      "lambdaWmK": 0.0369641052165,
+      "nuM2s": 3.24248825564e-05,
+      "prandtl": 0.697879813407
+    },
+    {
+      "temperatureC": 190,
+      "lambdaWmK": 0.0376087058133,
+      "nuM2s": 3.3665398075e-05,
+      "prandtl": 0.697894414
+    },
+    {
+      "temperatureC": 200,
+      "lambdaWmK": 0.0382486168743,
+      "nuM2s": 3.49232808247e-05,
+      "prandtl": 0.697969622861
+    },
+    {
+      "temperatureC": 210,
+      "lambdaWmK": 0.0388839761815,
+      "nuM2s": 3.61983541305e-05,
+      "prandtl": 0.698102566503
+    },
+    {
+      "temperatureC": 220,
+      "lambdaWmK": 0.0395149160385,
+      "nuM2s": 3.74904477405e-05,
+      "prandtl": 0.6982903422
+    },
+    {
+      "temperatureC": 230,
+      "lambdaWmK": 0.0401415635436,
+      "nuM2s": 3.87993975175e-05,
+      "prandtl": 0.698530032234
+    },
+    {
+      "temperatureC": 240,
+      "lambdaWmK": 0.0407640408481,
+      "nuM2s": 4.01250451494e-05,
+      "prandtl": 0.69881871772
+    },
+    {
+      "temperatureC": 250,
+      "lambdaWmK": 0.0413824653993,
+      "nuM2s": 4.14672378768e-05,
+      "prandtl": 0.699153491779
+    },
+    {
+      "temperatureC": 260,
+      "lambdaWmK": 0.0419969501702,
+      "nuM2s": 4.28258282373e-05,
+      "prandtl": 0.699531471887
+    },
+    {
+      "temperatureC": 270,
+      "lambdaWmK": 0.0426076038755,
+      "nuM2s": 4.42006738252e-05,
+      "prandtl": 0.699949811272
+    },
+    {
+      "temperatureC": 280,
+      "lambdaWmK": 0.0432145311762,
+      "nuM2s": 4.55916370641e-05,
+      "prandtl": 0.700405709289
+    },
+    {
+      "temperatureC": 290,
+      "lambdaWmK": 0.0438178328721,
+      "nuM2s": 4.69985849939e-05,
+      "prandtl": 0.700896420714
+    },
+    {
+      "temperatureC": 300,
+      "lambdaWmK": 0.0444176060836,
+      "nuM2s": 4.84213890688e-05,
+      "prandtl": 0.701419263958
+    },
+    {
+      "temperatureC": 310,
+      "lambdaWmK": 0.0450139444237,
+      "nuM2s": 4.98599249674e-05,
+      "prandtl": 0.701971628195
+    },
+    {
+      "temperatureC": 320,
+      "lambdaWmK": 0.0456069381602,
+      "nuM2s": 5.1314072413e-05,
+      "prandtl": 0.702550979435
+    },
+    {
+      "temperatureC": 330,
+      "lambdaWmK": 0.0461966743687,
+      "nuM2s": 5.27837150033e-05,
+      "prandtl": 0.703154865593
+    },
+    {
+      "temperatureC": 340,
+      "lambdaWmK": 0.046783237078,
+      "nuM2s": 5.42687400501e-05,
+      "prandtl": 0.703780920596
+    },
+    {
+      "temperatureC": 350,
+      "lambdaWmK": 0.0473667074067,
+      "nuM2s": 5.57690384271e-05,
+      "prandtl": 0.704426867586
+    },
+    {
+      "temperatureC": 360,
+      "lambdaWmK": 0.0479471636932,
+      "nuM2s": 5.72845044256e-05,
+      "prandtl": 0.705090521299
+    },
+    {
+      "temperatureC": 370,
+      "lambdaWmK": 0.0485246816185,
+      "nuM2s": 5.8815035618e-05,
+      "prandtl": 0.705769789679
+    },
+    {
+      "temperatureC": 380,
+      "lambdaWmK": 0.0490993343218,
+      "nuM2s": 6.03605327282e-05,
+      "prandtl": 0.706462674787
+    },
+    {
+      "temperatureC": 390,
+      "lambdaWmK": 0.0496711925112,
+      "nuM2s": 6.19208995084e-05,
+      "prandtl": 0.7071672731
+    },
+    {
+      "temperatureC": 400,
+      "lambdaWmK": 0.050240324568,
+      "nuM2s": 6.34960426224e-05,
+      "prandtl": 0.707881775238
+    },
+    {
+      "temperatureC": 410,
+      "lambdaWmK": 0.0508067966452,
+      "nuM2s": 6.50858715346e-05,
+      "prandtl": 0.708604465203
+    },
+    {
+      "temperatureC": 420,
+      "lambdaWmK": 0.0513706727616,
+      "nuM2s": 6.66902984045e-05,
+      "prandtl": 0.709333719186
+    },
+    {
+      "temperatureC": 430,
+      "lambdaWmK": 0.0519320148908,
+      "nuM2s": 6.83092379857e-05,
+      "prandtl": 0.710068004
+    },
+    {
+      "temperatureC": 440,
+      "lambdaWmK": 0.0524908830459,
+      "nuM2s": 6.99426075311e-05,
+      "prandtl": 0.710805875192
+    },
+    {
+      "temperatureC": 450,
+      "lambdaWmK": 0.0530473353594,
+      "nuM2s": 7.15903267011e-05,
+      "prandtl": 0.711545974891
+    },
+    {
+      "temperatureC": 460,
+      "lambdaWmK": 0.0536014281598,
+      "nuM2s": 7.3252317477e-05,
+      "prandtl": 0.712287029426
+    },
+    {
+      "temperatureC": 470,
+      "lambdaWmK": 0.0541532160442,
+      "nuM2s": 7.49285040784e-05,
+      "prandtl": 0.713027846769
+    },
+    {
+      "temperatureC": 480,
+      "lambdaWmK": 0.0547027519471,
+      "nuM2s": 7.6618812884e-05,
+      "prandtl": 0.713767313837
+    },
+    {
+      "temperatureC": 490,
+      "lambdaWmK": 0.0552500872058,
+      "nuM2s": 7.83231723561e-05,
+      "prandtl": 0.714504393677
+    },
+    {
+      "temperatureC": 500,
+      "lambdaWmK": 0.0557952716236,
+      "nuM2s": 8.00415129692e-05,
+      "prandtl": 0.715238122586
+    },
+    {
+      "temperatureC": 510,
+      "lambdaWmK": 0.0563383535286,
+      "nuM2s": 8.17737671404e-05,
+      "prandtl": 0.715967607175
+    },
+    {
+      "temperatureC": 520,
+      "lambdaWmK": 0.0568793798307,
+      "nuM2s": 8.35198691641e-05,
+      "prandtl": 0.716692021405
+    },
+    {
+      "temperatureC": 530,
+      "lambdaWmK": 0.0574183960755,
+      "nuM2s": 8.52797551492e-05,
+      "prandtl": 0.717410603623
+    },
+    {
+      "temperatureC": 540,
+      "lambdaWmK": 0.0579554464959,
+      "nuM2s": 8.70533629587e-05,
+      "prandtl": 0.718122653609
+    },
+    {
+      "temperatureC": 550,
+      "lambdaWmK": 0.0584905740613,
+      "nuM2s": 8.88406321521e-05,
+      "prandtl": 0.718827529657
+    },
+    {
+      "temperatureC": 560,
+      "lambdaWmK": 0.0590238205244,
+      "nuM2s": 9.06415039305e-05,
+      "prandtl": 0.719524645688
+    },
+    {
+      "temperatureC": 570,
+      "lambdaWmK": 0.0595552264656,
+      "nuM2s": 9.24559210835e-05,
+      "prandtl": 0.720213468431
+    },
+    {
+      "temperatureC": 580,
+      "lambdaWmK": 0.0600848313366,
+      "nuM2s": 9.42838279385e-05,
+      "prandtl": 0.720893514656
+    },
+    {
+      "temperatureC": 590,
+      "lambdaWmK": 0.0606126735005,
+      "nuM2s": 9.61251703126e-05,
+      "prandtl": 0.721564348489
+    },
+    {
+      "temperatureC": 600,
+      "lambdaWmK": 0.0611387902708,
+      "nuM2s": 9.79798954654e-05,
+      "prandtl": 0.72222557879
+    },
+    {
+      "temperatureC": 610,
+      "lambdaWmK": 0.0616632179494,
+      "nuM2s": 9.98479520548e-05,
+      "prandtl": 0.722876856631
+    },
+    {
+      "temperatureC": 620,
+      "lambdaWmK": 0.0621859918615,
+      "nuM2s": 0.000101729290094,
+      "prandtl": 0.723517872844
+    },
+    {
+      "temperatureC": 630,
+      "lambdaWmK": 0.0627071463904,
+      "nuM2s": 0.000103623860909,
+      "prandtl": 0.724148355667
+    },
+    {
+      "temperatureC": 640,
+      "lambdaWmK": 0.0632267150096,
+      "nuM2s": 0.000105531617103,
+      "prandtl": 0.724768068481
+    },
+    {
+      "temperatureC": 650,
+      "lambdaWmK": 0.0637447303145,
+      "nuM2s": 0.000107452512513,
+      "prandtl": 0.725376807627
+    },
+    {
+      "temperatureC": 660,
+      "lambdaWmK": 0.0642612240523,
+      "nuM2s": 0.000109386502175,
+      "prandtl": 0.725974400332
+    },
+    {
+      "temperatureC": 670,
+      "lambdaWmK": 0.0647762271505,
+      "nuM2s": 0.000111333542293,
+      "prandtl": 0.726560702706
+    },
+    {
+      "temperatureC": 680,
+      "lambdaWmK": 0.0652897697447,
+      "nuM2s": 0.000113293590199,
+      "prandtl": 0.727135597848
+    },
+    {
+      "temperatureC": 690,
+      "lambdaWmK": 0.0658018812048,
+      "nuM2s": 0.000115266604325,
+      "prandtl": 0.727698994025
+    },
+    {
+      "temperatureC": 700,
+      "lambdaWmK": 0.0663125901604,
+      "nuM2s": 0.000117252544167,
+      "prandtl": 0.728250822949
+    },
+    {
+      "temperatureC": 710,
+      "lambdaWmK": 0.0668219245252,
+      "nuM2s": 0.000119251370261,
+      "prandtl": 0.728791038133
+    },
+    {
+      "temperatureC": 720,
+      "lambdaWmK": 0.0673299115199,
+      "nuM2s": 0.000121263044147,
+      "prandtl": 0.729319613333
+    },
+    {
+      "temperatureC": 730,
+      "lambdaWmK": 0.0678365776951,
+      "nuM2s": 0.000123287528348,
+      "prandtl": 0.729836541064
+    },
+    {
+      "temperatureC": 740,
+      "lambdaWmK": 0.0683419489524,
+      "nuM2s": 0.000125324786337,
+      "prandtl": 0.730341831208
+    },
+    {
+      "temperatureC": 750,
+      "lambdaWmK": 0.0688460505652,
+      "nuM2s": 0.000127374782514,
+      "prandtl": 0.730835509679
+    },
+    {
+      "temperatureC": 760,
+      "lambdaWmK": 0.0693489071985,
+      "nuM2s": 0.000129437482181,
+      "prandtl": 0.731317617176
+    },
+    {
+      "temperatureC": 770,
+      "lambdaWmK": 0.0698505429279,
+      "nuM2s": 0.000131512851516,
+      "prandtl": 0.731788207995
+    },
+    {
+      "temperatureC": 780,
+      "lambdaWmK": 0.0703509812583,
+      "nuM2s": 0.00013360085755,
+      "prandtl": 0.732247348916
+    },
+    {
+      "temperatureC": 790,
+      "lambdaWmK": 0.0708502451409,
+      "nuM2s": 0.000135701468147,
+      "prandtl": 0.732695118149
+    },
+    {
+      "temperatureC": 800,
+      "lambdaWmK": 0.0713483569905,
+      "nuM2s": 0.000137814651977,
+      "prandtl": 0.733131604345
+    },
+    {
+      "temperatureC": 810,
+      "lambdaWmK": 0.0718453387021,
+      "nuM2s": 0.000139940378502,
+      "prandtl": 0.733556905659
+    },
+    {
+      "temperatureC": 820,
+      "lambdaWmK": 0.0723412116662,
+      "nuM2s": 0.000142078617949,
+      "prandtl": 0.73397112888
+    },
+    {
+      "temperatureC": 830,
+      "lambdaWmK": 0.0728359967839,
+      "nuM2s": 0.000144229341293,
+      "prandtl": 0.734374388605
+    },
+    {
+      "temperatureC": 840,
+      "lambdaWmK": 0.0733297144819,
+      "nuM2s": 0.000146392520239,
+      "prandtl": 0.734766806468
+    },
+    {
+      "temperatureC": 850,
+      "lambdaWmK": 0.073822384726,
+      "nuM2s": 0.000148568127202,
+      "prandtl": 0.735148510418
+    },
+    {
+      "temperatureC": 860,
+      "lambdaWmK": 0.0743140270351,
+      "nuM2s": 0.000150756135289,
+      "prandtl": 0.73551963404
+    },
+    {
+      "temperatureC": 870,
+      "lambdaWmK": 0.0748046604939,
+      "nuM2s": 0.000152956518285,
+      "prandtl": 0.735880315921
+    },
+    {
+      "temperatureC": 880,
+      "lambdaWmK": 0.0752943037659,
+      "nuM2s": 0.000155169250631,
+      "prandtl": 0.736230699058
+    },
+    {
+      "temperatureC": 890,
+      "lambdaWmK": 0.0757829751047,
+      "nuM2s": 0.000157394307413,
+      "prandtl": 0.736570930308
+    },
+    {
+      "temperatureC": 900,
+      "lambdaWmK": 0.0762706923668,
+      "nuM2s": 0.000159631664341,
+      "prandtl": 0.736901159867
+    },
+    {
+      "temperatureC": 910,
+      "lambdaWmK": 0.076757473022,
+      "nuM2s": 0.000161881297741,
+      "prandtl": 0.737221540791
+    },
+    {
+      "temperatureC": 920,
+      "lambdaWmK": 0.0772433341646,
+      "nuM2s": 0.000164143184534,
+      "prandtl": 0.737532228552
+    },
+    {
+      "temperatureC": 930,
+      "lambdaWmK": 0.0777282925239,
+      "nuM2s": 0.000166417302224,
+      "prandtl": 0.737833380613
+    },
+    {
+      "temperatureC": 940,
+      "lambdaWmK": 0.0782123644746,
+      "nuM2s": 0.000168703628884,
+      "prandtl": 0.738125156051
+    },
+    {
+      "temperatureC": 950,
+      "lambdaWmK": 0.0786955660461,
+      "nuM2s": 0.000171002143146,
+      "prandtl": 0.738407715189
+    },
+    {
+      "temperatureC": 960,
+      "lambdaWmK": 0.0791779129324,
+      "nuM2s": 0.000173312824182,
+      "prandtl": 0.738681219271
+    },
+    {
+      "temperatureC": 970,
+      "lambdaWmK": 0.0796594205011,
+      "nuM2s": 0.000175635651695,
+      "prandtl": 0.738945830147
+    },
+    {
+      "temperatureC": 980,
+      "lambdaWmK": 0.080140103802,
+      "nuM2s": 0.000177970605908,
+      "prandtl": 0.739201709996
+    },
+    {
+      "temperatureC": 990,
+      "lambdaWmK": 0.0806199775762,
+      "nuM2s": 0.000180317667549,
+      "prandtl": 0.739449021055
+    },
+    {
+      "temperatureC": 1000,
+      "lambdaWmK": 0.0810990562639,
+      "nuM2s": 0.000182676817842,
+      "prandtl": 0.739687925383
+    }
+  ]
+}

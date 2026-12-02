@@ -1,0 +1,18 @@
+{
+  "name": "termal-app",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "packageManager": "npm@11.19.1",
+  "engines": { "node": "24.22.3", "npm": "11.19.1" },
+  "scripts": {
+    "dev": "npm run dev -w @termal/client",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present",
+    "android:sync": "npm run build && npm run android:sync -w @termal/client",
+    "android:debug": "npm run android:sync && cd apps/client/android && ./gradlew assembleDebug"
+  },
+  "devDependencies": { "@types/node": "24.12.3", "typescript": "5.9.3" }
+}
